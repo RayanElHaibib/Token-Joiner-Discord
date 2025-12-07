@@ -1,0 +1,26 @@
+{
+  "name": "discord-voice-manager",
+  "version": "1.0.0",
+  "description": "Discord Voice Channel Manager with Multi-Account Support",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:safe": "node start-safe.js",
+    "check": "node check-deps.js",
+    "test": "node -c index.js",
+    "dev": "node --inspect index.js"
+  },
+  "keywords": ["discord", "voice", "manager", "multi-accounts"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@discordjs/opus": "^0.10.0",
+    "@discordjs/voice": "^0.18.0",
+    "@types/node": "^20.11.25",
+    "discord.js-selfbot-v13": "^3.5.1",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.3",
+    "ffmpeg-static": "^5.2.0",
+    "node-fetch": "^3.3.2"
+  }
+}
